@@ -1,2 +1,2 @@
-# Phoneix
+# Phoenix
 Arise
